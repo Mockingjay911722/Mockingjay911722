@@ -5,7 +5,7 @@ My name is Siquan Chen. I am now a mathematics major student in the University o
 
 | Project | What it does | Tools |
 | --- | --- | --- |
-| [Stellar Evolution](https://github.com/Mockingjay911722/Stellar-Evolution) | Models how mass moves between gas, stars, black holes, white dwarfs and neutron stars | Python, NumPy, SciPy |
+| Stellar Evolution (private) | Models how mass moves between gas, stars, black holes, white dwarfs and neutron stars; final year project | Python, NumPy, SciPy |
 | Hypsographic Curve (private) | Compares the elevation distributions of Earth, Venus, Mars and rocky exoplanets; Summer Research Programme | Python, NumPy |
 | [Cluster Number Counts](https://github.com/Mockingjay911722/Cluster-Number-Counts) | Calculates the distribution of galaxy clusters over redshift | Python, colossus, SciPy |
 | [Eigenvalue Methods Report](https://github.com/Mockingjay911722/321-Report_Numerical_Analysis) | Reading report on QR algorithms for eigenvalue problems, with code | LaTeX, MATLAB |
