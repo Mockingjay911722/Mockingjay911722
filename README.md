@@ -1,14 +1,15 @@
-# Hi, 你好，こんにちは, hallo,　🥳
-My name is Siquan Chen. I am now a mathematics major student in the University of Liverpool(Xi'an-Jiaotong Liverpool University). I hold my interest on Astronomy. I am now working and applying for further study in such field.
+# Hi, 你好, こんにちは, hallo 🥳
+
+I'm Siquan Chen. I studied Applied Mathematics (BSc) at Xi'an Jiaotong-Liverpool University, and my main interest is astronomy. Most of my projects are numerical models of stars, planets and galaxy clusters.
 
 ## Projects
 
 | Project | What it does | Tools |
 | --- | --- | --- |
-| Stellar Evolution (private) | Models how mass moves between gas, stars, black holes, white dwarfs and neutron stars; final year project | Python, NumPy, SciPy |
+| [Cluster Number Counts](https://github.com/Mockingjay911722/Cluster-Number-Counts) | Predicts how many galaxy clusters appear at each redshift, and recovers the cosmological parameters from simulated counts with MCMC | Python, colossus, emcee |
+| Stellar Evolution (private) | Models how mass moves between gas, stars, black holes, white dwarfs and neutron stars; final year project, 2025 | Python, NumPy, SciPy |
 | Hypsographic Curve (private) | Compares the elevation distributions of Earth, Venus, Mars and rocky exoplanets; Summer Research Programme | Python, NumPy |
-| [Cluster Number Counts](https://github.com/Mockingjay911722/Cluster-Number-Counts) | Calculates the distribution of galaxy clusters over redshift | Python, colossus, SciPy |
-| Eigenvalue Methods Report (private) | Reading report on QR algorithms for eigenvalue problems, with code | LaTeX, MATLAB |
+| Eigenvalue Methods Report (private) | Explains QR algorithms for eigenvalue problems, with code; coursework report | MATLAB, LaTeX |
 
 ## Find me on
 
