@@ -1,6 +1,6 @@
 # Hi, 你好, こんにちは, hallo 🥳
 
-I'm Siquan Chen. I am an MSc student in Astronomy at Leiden Observatory, after a BSc in Applied Mathematics at Xi'an Jiaotong-Liverpool University. Most of my projects are numerical models of stars, planets and galaxy clusters.
+I'm Siquan Chen. I am an MSc student in Astronomy at Leiden Observatory, after a joint BSc programme in Applied Mathematics at Xi'an Jiaotong-Liverpool University and the University of Liverpool. Most of my projects are numerical models of stars, planets and galaxy clusters.
 
 This page is also the index of my repositories. 🔒 marks a private one, whose link opens only for people with access.
 
