@@ -27,7 +27,7 @@ This page is also the index of my repositories. 🔒 marks a private one, whose 
 
 | Repository | What it is about | Tools |
 | --- | --- | --- |
-| 🔒 [My Cognition and Possible Discovery](https://github.com/Mockingjay911722/My-cognition-and-possible-discovery) | Personal notes and open questions on mathematics, mechanics, relativity and everyday phenomena | LaTeX |
+| 🔒 [My Cognition and Possible Discovery](https://github.com/Mockingjay911722/My-cognition-and-possible-discovery) | Personal study notes and open questions | LaTeX |
 
 ## More · 其他
 
