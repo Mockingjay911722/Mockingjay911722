@@ -22,6 +22,7 @@ This page is also the index of my repositories. 🔒 marks a private one, whose 
 | [AMUSE Assignments](https://github.com/Mockingjay911722/AMUSE-Assignements) | Group coursework with the AMUSE simulation framework: can a planet survive while its star becomes a white dwarf? | Python, Jupyter, AMUSE |
 | 🔒 [AMUSE Project Report](https://github.com/Mockingjay911722/SMA_project_report) | The written report for the AMUSE group project | LaTeX |
 | 🔒 [Eigenvalue Methods Report](https://github.com/Mockingjay911722/321-Report_Numerical_Analysis) | Explains QR algorithms for eigenvalue problems, with code; numerical analysis coursework | MATLAB, LaTeX |
+| 🔒 [Solar Physics Internship](https://github.com/Mockingjay911722/Solar-Physics-Internship) | Introduction to solar physics: observing the Sun, the coronal magnetic field and magnetic reconnection; with an [interactive guide](https://mockingjay911722.github.io/research/solar-eruptions/); July 2025 | LaTeX |
 
 ## Thinking · 思考
 
